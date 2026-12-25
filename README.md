@@ -54,7 +54,7 @@ Data Analyst | Business Analyst | Data Scientist | AI/ML Engineer
 
 📍 Pune, Maharashtra, India
 
-📫 Email: YOUR_EMAIL_ADDRESS
+📫 Email: gauravkatre55@gmail.com
 
 </td>
 
